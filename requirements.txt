@@ -1,0 +1,10 @@
+# requirements.txt
+streamlit
+langchain-community
+langchain-openai
+langchain-google-genai
+langchain-text-splitters
+pypdf
+chromadb
+tiktoken
+python-dotenv
